@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "PrestaShop-2ae4d32f6206717abc31030c0cc08275",
+      "value": "fMQcpHD0y6I%3D65u8AKcJ2y0%3DomgUU1x%2BimE%3DjWmF1K6CJ24%3DV2yp%2BLfvm1E%3D4%2FYAspTMqAk%3DRMT6wdoS4uk%3D2i7n2hAoRy0%3DbLjj%2FBDhV%2FA%3D96n6Lx4wLgs%3DfKGDfwTwp0s%3D%2FAU1KvL0Eec%3DgwnaoKVUn5k%3DcOOYs0eyu0s%3D0igdk22HYuE%3D7ar%2FMN7Og%2Bg%3DGEGeQF5%2FUFg%3DwjelH4P1VI4%3DZtTjnsjW4NU%3DLLurHgrzaHM%3DJpLtLIeUF9c%3DrEVVmWvxGWo%3Dx0sLbfHzkC8%3Dc3srAa1TSmA%3DAyy7F7eO18s%3DpFb57tA%2BWD8%3DKTVGIT7fSWE%3DdupNJD0gOU4%3DLcudlBBfzK0%3DRKy4DKaToUY%3Dri09WZsUcP8%3D4AtTOQ7SOCc%3D20XPGztyUyE%3Dtff%2FMgvxAbI%3D%2Fx%2BH6EdGkmI%3D4lKE2QF%2F%2F7A%3DuOiM6BMLV4I%3DPr4tyyWgfFo%3DOUEpLhfZLfI%3D000310",
+      "domain": ".www.automationpractice.pl",
+      "path": "/",
+      "expires": 1759680656.478762,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
